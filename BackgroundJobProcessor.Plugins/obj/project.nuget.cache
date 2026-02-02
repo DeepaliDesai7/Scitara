@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "C38sAVQoe4E=",
+  "success": true,
+  "projectFilePath": "E:\\Repos\\Scitara-BackgroundCheck\\BackgroundJobProcessor.Plugins\\BackgroundJobProcessor.Plugins.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SHARVIL\\.nuget\\packages\\microsoft.openapi\\2.3.0\\microsoft.openapi.2.3.0.nupkg.sha512",
+    "C:\\Users\\SHARVIL\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\10.1.0\\swashbuckle.aspnetcore.swagger.10.1.0.nupkg.sha512",
+    "C:\\Users\\SHARVIL\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\10.1.0\\swashbuckle.aspnetcore.swaggergen.10.1.0.nupkg.sha512",
+    "C:\\Users\\SHARVIL\\.nuget\\packages\\system.text.json\\8.0.5\\system.text.json.8.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

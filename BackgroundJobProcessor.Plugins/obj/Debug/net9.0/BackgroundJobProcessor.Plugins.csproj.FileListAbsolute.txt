@@ -1,0 +1,15 @@
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\bin\Debug\net9.0\BackgroundJobProcessor.Plugins.deps.json
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\bin\Debug\net9.0\BackgroundJobProcessor.Plugins.dll
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\bin\Debug\net9.0\BackgroundJobProcessor.Plugins.pdb
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\bin\Debug\net9.0\BackgroundJobProcessor.Core.dll
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\bin\Debug\net9.0\BackgroundJobProcessor.Core.pdb
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\obj\Debug\net9.0\BackgroundJobProcessor.Plugins.csproj.AssemblyReference.cache
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\obj\Debug\net9.0\BackgroundJobProcessor.Plugins.GeneratedMSBuildEditorConfig.editorconfig
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\obj\Debug\net9.0\BackgroundJobProcessor.Plugins.AssemblyInfoInputs.cache
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\obj\Debug\net9.0\BackgroundJobProcessor.Plugins.AssemblyInfo.cs
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\obj\Debug\net9.0\BackgroundJobProcessor.Plugins.csproj.CoreCompileInputs.cache
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\obj\Debug\net9.0\Backgrou.235CD548.Up2Date
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\obj\Debug\net9.0\BackgroundJobProcessor.Plugins.dll
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\obj\Debug\net9.0\refint\BackgroundJobProcessor.Plugins.dll
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\obj\Debug\net9.0\BackgroundJobProcessor.Plugins.pdb
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Plugins\obj\Debug\net9.0\ref\BackgroundJobProcessor.Plugins.dll

@@ -1,0 +1,12 @@
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\bin\Debug\net9.0\BackgroundJobProcessor.Core.deps.json
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\bin\Debug\net9.0\BackgroundJobProcessor.Core.dll
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\bin\Debug\net9.0\BackgroundJobProcessor.Core.pdb
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\obj\Debug\net9.0\BackgroundJobProcessor.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\obj\Debug\net9.0\BackgroundJobProcessor.Core.AssemblyInfoInputs.cache
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\obj\Debug\net9.0\BackgroundJobProcessor.Core.AssemblyInfo.cs
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\obj\Debug\net9.0\BackgroundJobProcessor.Core.csproj.CoreCompileInputs.cache
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\obj\Debug\net9.0\BackgroundJobProcessor.Core.dll
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\obj\Debug\net9.0\refint\BackgroundJobProcessor.Core.dll
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\obj\Debug\net9.0\BackgroundJobProcessor.Core.pdb
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\obj\Debug\net9.0\ref\BackgroundJobProcessor.Core.dll
+E:\Repos\Scitara-BackgroundCheck\BackgroundJobProcessor.Core\obj\Debug\net9.0\BackgroundJobProcessor.Core.csproj.AssemblyReference.cache

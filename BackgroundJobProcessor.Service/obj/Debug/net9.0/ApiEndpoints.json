@@ -1,0 +1,134 @@
+[
+  {
+    "ContainingType": "BackgroundJobProcessor.Service.Controllers.ConfigurationController",
+    "Method": "GetConfiguration",
+    "RelativePath": "configuration",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackgroundJobProcessor.Service.Controllers.ConfigurationController",
+    "Method": "UpdateConfiguration",
+    "RelativePath": "configuration",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "configuration",
+        "Type": "BackgroundJobProcessor.Core.Models.QueueConfiguration",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackgroundJobProcessor.Service.Controllers.JobsController",
+    "Method": "ListJobs",
+    "RelativePath": "list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackgroundJobProcessor.Service.Controllers.JobsController",
+    "Method": "ListJobs",
+    "RelativePath": "list/{priority}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "priority",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackgroundJobProcessor.Service.Controllers.JobsController",
+    "Method": "GetJobStatus",
+    "RelativePath": "status/{jobId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "jobId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackgroundJobProcessor.Service.Controllers.JobsController",
+    "Method": "ResumeJob",
+    "RelativePath": "status/{jobId}/resume",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "jobId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackgroundJobProcessor.Service.Controllers.JobsController",
+    "Method": "StartJob",
+    "RelativePath": "status/{jobId}/start",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "jobId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackgroundJobProcessor.Service.Controllers.JobsController",
+    "Method": "StopJob",
+    "RelativePath": "status/{jobId}/stop",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "jobId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackgroundJobProcessor.Service.Controllers.JobsController",
+    "Method": "SubmitJob",
+    "RelativePath": "submit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BackgroundJobProcessor.Service.Controllers.SubmitJobRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
